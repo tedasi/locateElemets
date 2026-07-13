@@ -1,1 +1,14 @@
-pendiente
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/videos/*
+data/frames/*
+data/outputs/*
+!data/videos/.gitkeep
+!data/frames/.gitkeep
+!data/outputs/.gitkeep
+.env
+*.pt
+*.bin
+*.safetensors

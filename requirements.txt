@@ -1,1 +1,26 @@
-pendiente
+# --- Dependencias base de LocateAnything-3B (según model card oficial) ---
+opencv-python-headless==4.11.0.86
+transformers==4.57.1
+numpy==1.25.0
+Pillow==11.1.0
+peft
+torchvision
+decord==0.6.0
+lmdb==1.7.5
+
+# --- Utilidades adicionales del proyecto ---
+tqdm
+pyyaml
+python-dotenv
+
+# --- Tracking multi-objeto ---
+# SORT no tiene paquete oficial en PyPI estable; se vendoriza como módulo propio
+# en src/tracker.py (implementación basada en filtro de Kalman + IoU).
+scipy
+filterpy
+
+# NOTA IMPORTANTE:
+# torch NO se incluye aquí. Debe instalarse aparte según tu versión de CUDA,
+# siguiendo las instrucciones oficiales en https://pytorch.org/get-started/locally/
+# Ejemplo (CUDA 12.1):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121

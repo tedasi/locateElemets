@@ -1,1 +1,35 @@
-pendiente
+# Fase 0 - Configuración inicial de categorías ferroviarias a detectar.
+# Basado en el listado de elementos identificado en el proyecto Digital Rail.
+# Estos nombres se usan como 'categories' en worker.detect(image, categories).
+
+categories:
+  - catenary pole
+  - catenary portal
+  - signal
+  - traffic light
+  - balise
+  - hectometric marker
+  - fence
+  - sleeper
+  - track switch
+  - level crossing
+  - tunnel entrance
+  - underpass
+  - overpass
+  - platform
+  - technical cabinet
+  - inspection chamber
+  - drainage ditch
+  - vegetation encroaching track
+  - rail
+
+# Parámetros de inferencia por defecto (Fase 0 - valores de referencia)
+inference_defaults:
+  generation_mode: hybrid   # fast | slow | hybrid
+  max_new_tokens: 2048
+  temperature: 0.7
+
+# Parámetros de tracking (se detallarán en Fase 3)
+tracking_defaults:
+  iou_threshold: 0.3
+  max_frames_lost: 15
